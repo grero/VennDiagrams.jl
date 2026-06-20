@@ -16,7 +16,7 @@ function find_d(r1, r2, A)
     first(q.minimizer)
 end
 
-function plot_venn!(ax, S1::AbstractVector{<:Integer},S2::AbstractVector{<:Integer};kwargs...)
+function plot_venn!(ax, S1::AbstractVector{<:Any},S2::AbstractVector{<:Any};kwargs...)
     r1 = sqrt(length(S1)/pi)
     r2 = sqrt(length(S2)/pi)
     S12 = intersect(S1,S2)
